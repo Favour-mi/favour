@@ -1,0 +1,12 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#FFE082"/>
+  <rect y="500" width="800" height="100" fill="#FFC107"/>
+  <ellipse cx="400" cy="300" rx="80" ry="100" fill="#fff"/>
+  <circle cx="400" cy="250" r="50" fill="#fff"/>
+  <circle cx="380" cy="240" r="10" fill="#000"/>
+  <circle cx="420" cy="240" r="10" fill="#000"/>
+  <path d="M 400 260 L 420 270 L 400 265 Z" fill="#FF9800"/>
+  <path d="M 350 320 L 320 380 L 340 320 Z" fill="#FF5722"/>
+  <path d="M 450 320 L 480 380 L 460 320 Z" fill="#FF5722"/>
+  <text x="400" y="550" font-family="Arial" font-size="48" fill="#fff" text-anchor="middle" font-weight="bold">Poultry Farming</text>
+</svg>

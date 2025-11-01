@@ -1,0 +1,7 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#8BC34A"/>
+  <rect y="400" width="800" height="200" fill="#689F38"/>
+  <circle cx="150" cy="150" r="60" fill="#FDD835"/>
+  <path d="M 200 450 Q 250 400 300 450 Q 350 400 400 450 Q 450 400 500 450 Q 550 400 600 450" stroke="#4CAF50" stroke-width="8" fill="none"/>
+  <text x="400" y="320" font-family="Arial" font-size="48" fill="#fff" text-anchor="middle" font-weight="bold">Sustainable Farming</text>
+</svg>

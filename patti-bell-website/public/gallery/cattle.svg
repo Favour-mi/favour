@@ -1,0 +1,12 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#A5D6A7"/>
+  <rect y="450" width="800" height="150" fill="#66BB6A"/>
+  <ellipse cx="400" cy="300" rx="120" ry="80" fill="#795548"/>
+  <circle cx="350" cy="280" r="15" fill="#fff"/>
+  <circle cx="450" cy="280" r="15" fill="#fff"/>
+  <circle cx="350" cy="280" r="8" fill="#000"/>
+  <circle cx="450" cy="280" r="8" fill="#000"/>
+  <rect x="360" y="350" width="20" height="100" fill="#795548"/>
+  <rect x="420" y="350" width="20" height="100" fill="#795548"/>
+  <text x="400" y="550" font-family="Arial" font-size="48" fill="#fff" text-anchor="middle" font-weight="bold">Cattle Grazing</text>
+</svg>

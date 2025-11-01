@@ -1,0 +1,14 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#FFCCBC"/>
+  <rect y="500" width="800" height="100" fill="#FF8A65"/>
+  <ellipse cx="400" cy="320" rx="100" ry="70" fill="#F48FB1"/>
+  <circle cx="400" cy="280" r="60" fill="#F48FB1"/>
+  <circle cx="380" cy="270" r="12" fill="#000"/>
+  <circle cx="420" cy="270" r="12" fill="#000"/>
+  <ellipse cx="400" cy="300" rx="25" ry="20" fill="#EC407A"/>
+  <circle cx="390" cy="295" r="6" fill="#C2185B"/>
+  <circle cx="410" cy="295" r="6" fill="#C2185B"/>
+  <rect x="360" y="370" width="20" height="80" fill="#F48FB1"/>
+  <rect x="420" y="370" width="20" height="80" fill="#F48FB1"/>
+  <text x="400" y="550" font-family="Arial" font-size="48" fill="#fff" text-anchor="middle" font-weight="bold">Piggery</text>
+</svg>
